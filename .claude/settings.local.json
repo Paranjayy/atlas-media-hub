@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(mv app/* app/.[!.]* .)",
+      "Bash(rmdir app *)",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(command -v chromium-cli)",
+      "Bash(command -v playwright)",
+      "Bash(command -v chromium)",
+      "Bash(curl -fsS http://127.0.0.1:5173/)"
+    ]
+  }
+}
